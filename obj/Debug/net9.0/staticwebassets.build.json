@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "TVzFwzlXlbQG1sXVFSG0me3Gzt0c1+Zu7nRV0sdk1Zg=",
+  "Source": "dotnetapi",
+  "BasePath": "_content/dotnetapi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
